@@ -1,7 +1,7 @@
 # GEO Dialogue Series 2027 – icon sets
 
 **Status:** 🟢 active (icon sets ready; DMP style not yet chosen)
-**Last updated:** 2026-12-19
+**Last updated:** 2026-12-20
 **Applies to:** Icons for the GEO Data and Knowledge Dialogue Series 2027 (Option B, Earth and data sources), plus DMP-style variants
 
 ## Summary
@@ -76,7 +76,9 @@ All icons are also in Canva Uploads.
 
 ## Related artifacts
 - [Canva: GEO Data and Knowledge Dialogue Series 2027](https://www.canva.com/d/hXnc5sGU7DnhTYm): slides and icon pages (8–12)
-- `GEO_Icons_Archive_2026-12-19.zip`: all three icon sets, overview sheets and source scripts
+- `GEO_Icons_Archive_2026-12-19.zip`: all three icon sets, overview sheets and source scripts (outside the repository)
+- GitHub: `icons/dialogue-style/`, `icons/dmp-style-ring/`, `icons/dmp-style-no-ring/`, scripts in `scripts/`. See `repository.md`
 
 ## Log
 - **2026-12-19:** Created. Archived the three icon sets from the session (Dialogue style, DMP with ring, DMP without ring), with Canva pages and media IDs.
+- **2026-12-20:** Added where the icons are in the GitHub repository.
